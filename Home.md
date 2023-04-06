@@ -9,7 +9,7 @@ Currently FF.py is capable of preparing the input files for the following quantu
 Unfortunately, the default precision of energy and dipole moments printout in all the above programs must be increased in order to obtain a meaningful results of the first and second hyperpolarizabilities. In the case of Gaussian package the data are extracted from the checkpoint files while for the remaining packages the log files are required.
 
 # Download & Install
-FF.py is freely available for download from our [git repository](https://gitlab.com/rgora/ff.py.git) under the terms of the GNU General Public License. Please note that it requires python (tested on version 2.6.6) and numpy (tested on version 1.4.1).
+FF.py is freely available for download from our [git repository](https://github.com/rgora/FF.py.git) under the terms of the GNU General Public License. Please note that it requires python (tested on version 2.6.6) and numpy (tested on version 1.4.1).
 
 # Support
 Please contact the author  Robert W. Góra <robert.gora@pwr.edu.pl>.
